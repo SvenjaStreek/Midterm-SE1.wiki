@@ -9,9 +9,10 @@ Sie bekommt eine Userstory und eine List<ActorDTO>. Sie gleicht dann die vorhand
 Falls ein Akteur gefunden wird: 20%
 Falls kein Akteur gefunden wird: -20& 
 
-**Hints **
+**Hints**
 Falls ein Nomen (großgeschrieben) gefunden wird: Ausgabe: Akteur („<<Nomen>>“) ist nicht bekannt (- 20%)
-**Details **
+
+**Details**
 Registrieren sie einen neuen Akteur!
 
 2. Klasse CheckValueStrategy (Mehrwert) 
@@ -19,7 +20,7 @@ Sie bekommt eine Userstory. Sie guckt dann mittels mehrerer Methoden, ob in der 
 - Konjunktionen wie "sodass", "um", "damit"... sind (20%)
 - ein Komma ist (nachdem die Konj. käme)  (10%)
 
-**Bewertung: 20 + 10 = 30 **
+**Bewertung: 20 + 10 = 30**
 Falls Konjunktion gefunden wird: 20 %
 Falls keine Konjunktion gefunden wird: -20% 
 Falls Komma gefunden wird: 10% 
@@ -27,6 +28,7 @@ Falls kein Komma gefunden wird: -10%
 
 **Hints**
 Kein schriftlicher Mehrwert zu erkennen (XY% von 30%)
+
 **Details**
 Fügen sie einen schriftlichen Mehrwert hinzu!
 
@@ -40,6 +42,7 @@ Sie bekommt eine Userstory. Sie prüft dann, ob diese Userstory
 
 **Hints**
 Funktionale Anforderungen nicht erfüllt! (XY% von 50%)
+
 **Details**
 Achten Sie auf die Erfüllung der funktionalen Anfoderungen! (kurz fassen!) 
 
