@@ -37,8 +37,7 @@ Fügen sie einen schriftlichen Mehrwert hinzu!
 
 --------------------------------------------------------------------------------------------------------------------------
 3. Klasse CheckFunctionalRequirementStrategy 
-Sie bekommt eine Userstory. Sie prüft dann, ob diese Userstory 
-**Bewertung: 10 + 5 + 15 + 15 + 5 = 50:**
+Sie bekommt eine Userstory. Sie prüft dann, ob diese Userstory...
 - nicht mehr als 200 Zeichen hat (10%)
 - nicht mehr als ein Komma hat (5%)
 - keine unnötigen Wörter wie "zudem", "außerdem", "desweiteren", "weiterhin"... (15%)
