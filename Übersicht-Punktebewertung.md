@@ -3,6 +3,8 @@ Es gibt insgesamt ein Algorithmus Interface und drei Algorithmen Klassen. Der Te
 Die Algorithmen sind das, was der Befehl "analyzse" ausführt. 
 Ausgabe: Die User Story mit der ID 3 hat folgende Qualität: XY% (<<Schulnote>>)
 
+-------------------------------------------------------------------------------------------------------------------------
+
 1. Klasse AdjustActorStrategy (Rolle/Akteur) 
 Sie bekommt eine Userstory und eine List<ActorDTO>. Sie gleicht dann die vorhandenen Akteure mit den ersten drei Wörtern der UserStory ab. 
 **Bewertung: 20 **
@@ -15,6 +17,7 @@ Falls ein Nomen (großgeschrieben) gefunden wird: Ausgabe: Akteur („<<Nomen>>�
 **Details**
 Registrieren sie einen neuen Akteur!
 
+--------------------------------------------------------------------------------------------------------------------------
 2. Klasse CheckValueStrategy (Mehrwert) 
 Sie bekommt eine Userstory. Sie guckt dann mittels mehrerer Methoden, ob in der Userstory 
 - Konjunktionen wie "sodass", "um", "damit"... sind (20%)
@@ -32,6 +35,7 @@ Kein schriftlicher Mehrwert zu erkennen (XY% von 30%)
 **Details**
 Fügen sie einen schriftlichen Mehrwert hinzu!
 
+--------------------------------------------------------------------------------------------------------------------------
 3. Klasse CheckFunctionalRequirementStrategy 
 Sie bekommt eine Userstory. Sie prüft dann, ob diese Userstory 
 - nicht mehr als 200 Zeichen hat (10%)
