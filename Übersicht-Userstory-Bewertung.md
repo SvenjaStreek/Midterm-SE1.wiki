@@ -12,10 +12,10 @@ Falls ein Akteur gefunden wird: 20%
 Falls kein Akteur gefunden wird: -20& 
 
 **Hints:**
-Falls ein Nomen (großgeschrieben) gefunden wird: Ausgabe: Akteur („<<Nomen>>“) ist nicht bekannt (- 20%)
+Registrieren sie einen neuen Akteur!
 
 **Details:**
-Registrieren sie einen neuen Akteur!
+Falls ein Nomen (großgeschrieben) gefunden wird: Ausgabe: Akteur („<<Nomen>>“) ist nicht bekannt (- 20%)
 
 --------------------------------------------------------------------------------------------------------------------------
 2. Klasse CheckValueStrategy (Mehrwert) 
@@ -30,10 +30,10 @@ Falls Komma gefunden wird: 10%
 Falls kein Komma gefunden wird: -10% 
 
 **Hints:**
-Kein schriftlicher Mehrwert zu erkennen (XY% von 30%)
+Fügen sie einen schriftlichen Mehrwert hinzu!
 
 **Details:**
-Fügen sie einen schriftlichen Mehrwert hinzu!
+Kein schriftlicher Mehrwert zu erkennen (XY% von 30%)
 
 --------------------------------------------------------------------------------------------------------------------------
 3. Klasse CheckFunctionalRequirementStrategy 
@@ -45,10 +45,10 @@ Sie bekommt eine Userstory. Sie prüft dann, ob diese Userstory...
 - nur ein "und" hat (5%) 
 
 **Hints:**
-Funktionale Anforderungen nicht erfüllt! (XY% von 50%)
+Achten Sie auf die Erfüllung der funktionalen Anfoderungen! (kurz fassen!) 
 
 **Details:**
-Achten Sie auf die Erfüllung der funktionalen Anfoderungen! (kurz fassen!) 
+Funktionale Anforderungen nicht erfüllt! (XY% von 50%)
 
 
 
